@@ -32,18 +32,19 @@
         </thead>
         <tbody>
             <tr>
-                <td>
-                    🐍Python
-                </td>
-                <td>
-                    //
-                </td>
+                <td>🐍Python</td>
+                <td>//</td>
                 <td>Git</td>
             </tr>
              <tr>
-                <td>
-                    ©️C
-                </td>
+                <td>©️C</td>
+                 <td>//</td>
+                 <td>//</td>
+            </tr>
+            <tr>
+                <td>🐹Golang</td>
+                 <td>//</td>
+                 <td>//</td>
             </tr>
         </tbody>
     </table>
