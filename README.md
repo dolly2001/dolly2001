@@ -6,9 +6,10 @@
 
 <div>
     <p text="bold" align="center">
-        Jobless-reincarnated-person
+        <b>Jobless-reincarnated-person</b>
         <br>
-        A little inclined towards core computer science, try to build and fix things.
+        A little inclined towards <b><i>core computer science</i></b>, try to <b><i>build and fix</i></b> things.
+        <br>
     </p>
 </div>
 
