@@ -7,7 +7,7 @@
     <p text="bold" align="center">
         <b>Jobless-reincarnated-person</b>
         <br>
-        A little inclined towards <b><i>core computer science</i></b>, try to <b><i>build and fix</i></b> scalable webapps.
+        A little inclined towards <b><i>core computer science</i></b>, try to <b><i>build and fix</i></b> scalable <b>web apps and system architectures</b>.
         <br>
     </p>
 </div>
